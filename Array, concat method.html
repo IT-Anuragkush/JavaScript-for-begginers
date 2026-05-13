@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>concat method</title>
+</head>
+<body>
+  <script>
+    var geek = ["rahul", "raj", "ram"];
+    //concat method
+    var new_geek = geek.concat("anurag", "shubham");
+    document.write(new_geek + "<br><br>");
+
+    //or
+
+    var geek1 = ["rahul", "raj", "ram"];
+    var geek2 = ["anurag", "shubham", "dada"];
+    var geek3 = [50, "bhai", 90];
+    //concat method
+    //var new_geek = geek1.concat(geek2);
+    var new_geek = geek1.concat(geek2, geek3);
+    document.write(new_geek);
+
+  </script>
+</body>
+</html>

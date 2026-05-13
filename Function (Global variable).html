@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hello js</title>
+  <script>
+    //accessible from anywhere 
+    var i=10;          //Global variable
+    function show()
+     {
+       document.write(i + "<br>");     //inside function 
+     }
+    show()
+    document.write(i + "<br>");     //outside function 
+
+    function disp()
+     {
+       var i=20;                //variable modify
+       document.write(i + "<br>");     //inside function 
+     }
+    disp();
+    document.write(i + "<br>");     //outside function 
+  
+
+    if(true);
+    {
+      document.write("if statement <br>");
+      document.write(i);
+    }
+  </script>
+  <br><br>
+  <script>
+    function disp()
+     {
+      document.write("second script <br>");
+       document.write(i + "<br>");     //inside function 
+     }
+    disp();
+    var i="anurag";                //variable modify
+    document.write(i + "<br>");     //outside function 
+  
+  
+    if(true);
+    {
+    
+      document.write(i);
+    }
+  </script>
+  
+</head>
+<body>
+  
+</body>
+</html>

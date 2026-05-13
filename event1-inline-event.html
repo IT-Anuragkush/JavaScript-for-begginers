@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      margin-top: 50px;
+      margin-left: 50px;
+    }
+    div{
+      width: 100px;
+      height: 50px;
+      background-color:darkkhaki;
+      color: black;
+      border: 1px solid red;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- we have many type of event we can search in google -->
+   
+  <!-- mouse event : - 
+              onclick
+              ondblclick
+              onmouseover / onmouseout
+              onmousemove
+              onmousedown / onmouseup -->
+
+
+  <h1 id="demo">i am heading</h1>
+
+  
+  <button onclick="console.log('button was cliked')">click me</button>
+
+  <button ondblclick="console.log('button was cliked 2x')">click me 2 times</button>
+
+  <div onmouseover="console.log('you are inside of div')">hover in side div</div>
+
+  <button onmouseup="this.innerHTML=Date()">The time is?</button>
+
+  <button onclick="document.getElementById('demo').innerHTML = Date()">The time is?</button>
+   
+
+  <script>
+
+  </script>
+
+</body>
+</html>

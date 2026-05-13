@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>js</title>
+  <script>
+    var fees = {};
+    fees.rohit =  100;
+    //fees.total = function()
+    fees['total'] = function() {                //method (function) 
+                      return(100+200);
+                      //document.write(100+200);
+                };                   
+    A=fees['total'] ();                         //function call
+    document.write(A + "<br><br");
+   
+    /*
+    //or
+    //var roll = {rahul:200,anurag:300,shubham:400,rohan:500 };
+    var roll = {rahul:2,
+                anurag:3,
+                shubham:4,
+                total: function(){
+                  return(10);
+                } 
+              };
+          //roll.total()
+          document.write(roll.total() + "<br>");           //call Method and display
+          document.write(roll.shubham);
+
+    */
+  </script>
+</head>
+<body>
+  
+</body>
+</html>

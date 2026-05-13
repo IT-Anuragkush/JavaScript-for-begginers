@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number with String</title>
+</head>
+<body>
+  <script>
+    //Number with string
+    var a = "50";                              // string 
+    var b = 10;                                // number
+    var c = 20;                                // number
+    var d = "hello";                           // string
+
+    // + works as concat with string
+    document.write( b + c + " ");                    //output - 30
+    document.write( typeof(b + c) + "<br>");             //typeof - Number + Number = Number
+    document.write( a + b + " ");                    //5010
+    document.write( typeof(a + b) + "<br>");             //String + Number = String
+    document.write( b + a + " ");                    //1050
+    document.write( typeof(b + a) + "<br>");             //Number + String = String
+    document.write( b + d + " ");                    //10hello
+    document.write( typeof(b + d) + "<br>");             //Number + String = String
+    document.write( d + b + " ");                    //hello10 
+    document.write( typeof(d + b) + "<br><br>");             //String + Number = String
+    
+   // other than + 
+    document.write( c - b + " ");                    //10
+    document.write( typeof(c - b) + "<br>");             //Number - Number = Number
+    document.write( a - b + " ");                    //40
+    document.write( typeof(a - b) + "<br>");             //String - Number = Number
+    document.write( b - a + " ");                    //-40
+    document.write( typeof(b - a) + "<br>");             //Number - String = Number
+    document.write( b - d + " ");                    //NaN
+    document.write( typeof(b - d) + "<br>");             //Number - String = Number(NaN)
+    document.write( d - b + " ");                    //NaN 
+    document.write( typeof(d - b) + "<br><br>");             //String - Number = Number(NaN)
+    
+  //and
+    document.write( b+c+a + " ");                    //3050     b+c and concat(+) a
+    document.write( typeof(c - b) + "<br>");            //Number+Number + String = Number
+    document.write( a+b+c + " ");                    //501020   not add, concat a+b+c        
+    document.write( typeof(c - b) + "<br>");            //String+Number+Number = Number
+    document.write( "result:" + b + c + " ");        //result:1020   result: concat b+c         
+    document.write( typeof(c - b) + "<br>");            //String+Number+Number = Number
+    document.write( b + c + "result:" + " ");        //result:1020   result: concat b+c         
+    document.write( typeof(c - b) + "<br>");            //String+Number+Number = Number
+  </script> 
+</body>
+</html>

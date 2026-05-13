@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+   <!-- 1. addEventListener -->
+   <!-- 2. removeEventListener -->
+
+  <button id="btn">click me</button>
+
+
+  <script>
+    let btn = document.getElementById("btn");
+
+    btn.addEventListener("click", () => { 
+      console.log("handeler fun 1");
+    });
+
+    let handler2 = () => {
+      console.log("handeler fun 2");
+    }
+
+    btn.addEventListener("click", handler2); 
+    
+    btn.removeEventListener("click", handler2);   // remove handler2 fun ✅
+
+    // btn.removeEventListener("click", () => {     // ❌ we can not remove this type
+    //   console.log("handeler fun 3");
+    // });
+    
+    btn.addEventListener("click", () => { 
+      console.log("handeler fun 3");
+    });
+
+    btn.addEventListener("click", () => {    
+      console.log("handeler fun 4");
+    });
+
+
+  </script>
+</body>
+</html>

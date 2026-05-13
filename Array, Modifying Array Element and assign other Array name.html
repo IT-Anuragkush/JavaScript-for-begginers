@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modifying Array</title>
+</head>
+<body>
+  <script>
+    var geek = ["rahul", "raj", "ram", 50, "raju"];
+    document.write(geek + "<br>");
+    geek[0] = "anurag";                         //Modifying Array Element
+    geek[3] = 70;
+    document.write(geek + "<br><br>");
+    
+    
+    var geek = ["rohit", "raju", "ramesh", 30];
+    var anurag = geek;                         //Modifying (asssign) other Array_name   
+    document.write(anurag + "<br>");
+    document.write(geek + "<br>");
+    anurag[0] = "rakesh";
+    anurag[3] = 90;
+    document.write(anurag + "<br>");
+    document.write(geek + "<br>");
+  </script>
+</body>
+</html>

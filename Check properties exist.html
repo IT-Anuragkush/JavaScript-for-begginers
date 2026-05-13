@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>check properties exist</title>
+</head>
+<body>
+  <script>
+    function Mobile(model_no){
+      this.model = model_no;
+      //this.memory = 4;
+    }
+    var samsung = new Mobile('Galaxy');
+    var nokia = new Mobile('3310');
+    
+    //typeof operator
+    if(typeof nokia.memory !== 'undefined'){
+           document.write("Available");
+    }
+    else{
+      document.write("Doesn't exist");
+    } 
+   /*
+    //in operator
+    function Mobile(){
+      this.model = "Galaxy";
+      this.memory = 4;
+    }
+    var samsung = new Mobile();
+    var nokia = new Mobile();
+
+    if('memory' in nokia){
+      document.write("Available");
+    }
+    else{
+      document.write("doesn't axist");
+    }
+  */
+  /*
+  function Mobile(){
+      this.model = 'Galaxy';
+      this.memory = 4;
+    }
+    var samsung = new Mobile();
+    var nokia = new Mobile();
+    
+    //typeof operator
+    if(nokia.hasOwnProperty("memory")){
+           document.write("Available");
+    }
+    else{
+      document.write("Doesn't exist");
+    }  
+    */
+  </script>
+</body>
+</html>

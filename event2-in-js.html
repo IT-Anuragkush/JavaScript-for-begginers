@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <h1 id="demo">i am heading</h1>
+  <button onclick="display()">show</button>
+
+  <button id="btn">click Me</button>
+
+  <script>
+    function display() {
+      document.getElementById("demo").innerHTML = "mai nhi sudharunga";
+    }
+
+
+
+   let btn = document.querySelector('#btn');
+
+   btn.onmousemove = () => {       // onclick/onmousemove karne pe arrow function chal raha hai
+    // document.write("hello world!");
+    document.getElementById("demo").innerHTML = "kyo nhi sudharoge";
+    }
+
+  //  or
+
+  // btn.onclick = display;   // onclick karne pe diplay function chal raha hai
+
+  </script>
+</body>
+</html>

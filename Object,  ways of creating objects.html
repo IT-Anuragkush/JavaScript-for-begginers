@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>creating Object</title>
+</head>
+<body>
+  <script>
+    //object literal
+    var fees = {};
+    fees.rahul = 200;
+    fees['anurag'] = 300;
+    document.write(fees.rahul + "<br>");
+    document.write(fees['anurag'] + "<br><br>");
+
+    //object lireral Declare and Initial
+    //var fees = {rahul:200, abhay:300, anurag:400};
+    var fees = {rahul:200,                            //or           
+                abhay:300, 
+                anurag:400
+              };
+    document.write(fees.rahul + "<br>");
+    document.write(fees['abhay'] + "<br><br>");
+
+    //object constructor
+    var fees = new Object();           //object constructor
+    fees.rahul = 200;
+    fees['anurag'] = 300;
+    fees.total = function(){
+      document.write(100+300 + "<br><br>");
+    }
+    fees.total();
+
+    //factory function
+    function mobile(){
+      color = 'white';
+      return{
+        model:'Galaxy',
+        price: 4000                        //here not use Method
+      }
+    }
+    var samsung = new mobile();
+    var nokia = new mobile();                
+    document.write(samsung.price);           
+    //if using Method than,
+    //sumsung.price();
+   
+    /*
+   //constructor function
+   function Mobile(){
+     this.model = 'Galaxy';
+     this.color = 'white';
+     this.price = function(){
+       document.write(this.model + "price Rs.5000");
+     }
+     var samsung = new Mobile();
+     var lg = new Mobile();
+     samsung.price();                       // call for price 
+     lg.price();                            // call for price 
+    */ 
+  </script>
+</body>
+</html>

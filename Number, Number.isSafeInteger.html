@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Number.isSafeInteger Method</title>
+</head>
+<body>
+  <script>
+    //Number.isSafeInteger() Metho
+    document.write("no paameter:" + Number.isSafeInteger() + "<br>");               //false   
+    document.write("100: " + Number.isSafeInteger(100) + "<br>");                   //true
+    document.write("-100: " + Number.isSafeInteger(-100) + "<br>");                 //true
+    document.write("200-100: " + Number.isSafeInteger(200-100) + "<br>");           //true
+    document.write("100.54: " + Number.isSafeInteger(100.54) + "<br>");             //false
+    document.write("0.1: " + Number.isSafeInteger(0.1) + "<br>");                   //false
+    document.write(' "100": ' + Number.isSafeInteger("100") + "<br>");              //false
+    document.write(' "hello": ' + Number.isSafeInteger("hello") + "<br>");          //false  
+    document.write("23719589435991739057351938994397347834209579: " 
+       + Number.isSafeInteger(23719589435991739057351938994397347834209579));        //false             
+            //it's integer but not safe integer
+  </script>
+</body>
+</html>

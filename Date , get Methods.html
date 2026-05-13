@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charget="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Date Methods</title>
+</head>
+<body>
+  <script>
+   //get Date Methods
+   //Day as Number 1-31
+   //Hours as Number 0-23
+   //month as Number 0-11   Ex - 0=jan
+   //week day as Number 0-6  Ex - 0=sun
+
+    var tarikh = new Date();
+
+    document.write("Current Date: " + tarikh + "<br>");                                    //current Date
+
+    document.write("Hour: " + tarikh.getHours() + "<br>");                                 //get Hour
+
+    document.write("Minute: " + tarikh.getMinutes() + "<br>");                             //get Minute
+
+    document.write("second: " + tarikh.getSeconds() + "<br>");                             //get second
+
+    document.write("Month: " + tarikh.getMonth() + "<br>");                                //get Month
+
+    document.write("Date: " + tarikh.getDate() + "<br>");                                  //get Date(tarikh)
+
+    document.write("year: " + tarikh.getFullYear() + "<br>");                              //get year
+      
+    document.write("Day: " + tarikh.getDay() + "<br>");                                    //Day
+
+  </script>
+</body>
+</html>

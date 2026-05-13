@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Removing Array Element and Length</title>
+</head>
+<body>
+  <script>
+    var geek = ["raj", "ram", "raju", 50];
+    document.write(geek + "<br>");
+    //Removing Element (delete)
+    delete geek[0];
+    delete geek[2];
+    document.write(geek + "<br>");           //remove Element but does not change length
+    document.write(geek[0] + "<br><br>");    //output - undefined
+    document.write(geek.length);             //Length property  output - 4
+  </script>
+</body>
+</html>

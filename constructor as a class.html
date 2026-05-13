@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>class using costum constructor</title>
+</head>
+<body>
+  <script>
+    var Mobile = function(model_No, sprice){
+      this.model = model_No;
+      this.color = 'white';
+      this.price = 4000;
+      this.sp = sprice;
+      this.sellingprice = function(){
+        return(this.price + this.sp); 
+          };
+      this.data = function(){
+        document.write("Model_no:" + this.model + "<br>" + "price:" + this.sellingprice() + "<br><br>");         //call sellingprice method
+          };
+      };
+      var samsung = new Mobile("Galaxy", 5000);
+      var nokia = new Mobile("3310", 3000);
+      samsung.data();
+      nokia.data();
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>toString Method</title>
+</head>
+<body>
+  <script>
+    var a = 10;
+    document.write(typeof(a) + "<br>");               //Number
+    var str = a.toString();
+    document.write(str + "<br>");                     //10 but it have change in string
+    document.write(typeof(str) + "<br><br>");         //String
+
+    document.write(a.toString(2) + "<br>");                    //10 - binary 1010
+    document.write(a.toString(8) + "<br>");                    //10 - octal 12
+    document.write(a.toString(16));                            //10 - hexadecimal a,
+  </script>
+</body>
+</html>

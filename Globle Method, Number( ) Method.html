@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number() Method</title>
+</head>
+<body>
+  <script>
+    ///globle js Method, Number()Mrthod
+    var a = true;
+    var b = false;
+    var c = 100;
+    var d = ' "100" ';
+    var e = "hello";
+    var f = new Date();
+    
+    document.write("True: " + Number(a) + "<br>");           //1
+    document.write("False: " + Number(b) + "<br>");          //0
+    document.write("100: " + Number(c) + "<br>");            //100
+    document.write(' "100": ' + Number(d) + "<br>");         //NaN
+    document.write(' "hello": ' + Number(e) + "<br>");       //NaN
+    document.write("Date: " + Number(f));                    //1649997555295
+
+  </script>
+</body>
+</html>

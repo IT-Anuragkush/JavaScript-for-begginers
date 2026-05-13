@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>for...in loop</title>
+</head>
+<body>
+  <script>
+    // let arr = [10, 20, 30];
+
+    // for (let i in arr) {
+    //   console.log(i);        // index
+    //   console.log(arr[i]);   // value
+    // }
+
+    function Mobile(){
+      this.model = "Galaxy";
+      this.color = "white";
+      this.ram = "3GB"
+      this.price = function(){
+        document.write(this.model + "price Rs.4000");
+      }
+    }
+    var samsung = new Mobile();
+    var nokia = new Mobile();
+    //samsung.price();
+    //console.log(samsung.ram);
+    
+    //Object.key(object_name)
+    //document.write(Object.keys(nikia));
+
+    for(var a in nokia){
+      //if(typeof nokia[a] !== "function"){
+      document.write(a + " " + nokia[a] + "<br>" ); 
+      document.write(a)  // it gives only key
+      //}   
+    }
+  </script>
+</body>
+</html>

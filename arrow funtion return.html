@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>js</title>
+  <script>
+    //return arrow function
+    var myfun= a => {
+      return a;
+    }
+    A=myfun(10);
+    document.write(A + "<br>","<br>");
+
+
+    var MYFUN= (a, b) => a+b; //when you give {} than write "return" compulsory
+    A=MYFUN(15, 20);
+    document.write(A + "<br>","<br>");
+
+    /*var myfun= a=> a;           //work
+      var myfun= a=> {a};         //would not work
+      var myfun= a=> {return a};  //work
+      */
+      var fun= a => a;
+      document.write(fun(10));
+  </script>
+</head>
+<body>
+  
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>js</title>
+  <script>
+    function show()
+    {
+      var i="i am local variable"    // local vriable
+      document.write(i);
+    }
+    show();
+    document.write(i);           //errer
+    /* you can not access local variable(i) here 
+    because this line is out of function */
+  </script>
+  <br><br>
+  <script>
+    function disp()
+    {
+      j="this is not local variable"  // global variable, because var not write
+      document.write(j + "<br>");
+    }
+    disp();
+    document.write(j);   //you can access here because now j is globle variable
+  </script>
+ 
+</head>
+<body>
+  
+</body>
+</html>

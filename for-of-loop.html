@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  <script>
+    // for...of loop generaly use for array and string
+    let arr = [10, 20, 30, 40];
+
+    for (let num of arr) {
+      console.log(num);
+    }
+
+    // or
+
+    let str = "Hello";
+
+    for (let ch of str) {
+      console.log(ch);
+    }
+
+    // or
+    
+    let arr1 = ["a", "b", "c"];
+
+    for (let i in arr1) {     // here use (for...in)
+      console.log(i); // index
+    }
+
+    for (let val of arr1) {
+      console.log(val); // value
+    }
+  </script>
+</body>
+</html>

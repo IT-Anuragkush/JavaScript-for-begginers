@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charget="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Date Methods</title>
+</head>
+<body>
+  <script>
+   //get Date Methods
+   //Day as Number 1-31
+   //Hours as Number 0-23
+   //month as Number 0-11   Ex - 0=jan
+   //week day as Number 0-6  Ex - 0=sun
+
+    var tarikh = new Date();
+    var Month = tarikh.getMonth();
+    var Day = tarikh.getDay();
+
+    //document.write("Month: " + getMonthName(Month) + "<br><br>");
+    //document.write("Day: " + getDayName(Day) + "<br>"); 
+    
+   //Month Name retrieve
+    function getMonthName(monthNumber){
+      var MName = ["January","February","March","April","May","June","July","August",
+                   "September", "October","November","December"];      //using array
+      return(MName[monthNumber]);                                      //with index as - array_name[0]
+    }
+    document.write("Month: " + getMonthName(Month) + "<br><br>");      //getMonthName is a Method and function call  
+
+
+  //Day Name retrieve
+    function getDayName(dayNumber){
+      var DName = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", 
+                  "friday", "Saturday"];                              //using array
+      return DName[dayNumber];                                        //with index as - array_name[0]
+    }
+    document.write("Day: " + getDayName(Day) + "<br>");               //getDayName is a Method and function call
+  </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>constructor</title>
+</head>
+<body>
+  <script>
+    //constructor
+    function Mobile(){
+      this.model = 3310;
+      this.price = function(){
+                        document.write(this.model + "price Rs.6000 <br><br>");
+                    }
+    }
+    var samsung = new Mobile();
+    samsung.price();
+
+    //constructor with parameter
+    function Mobile1(model_no){
+      this.model = model_no;
+      this.price = function(){
+                        document.write(this.model + "price Rs.6000 <br>");
+                    }
+    }
+    var samsung = new Mobile1('Galaxy');
+    var nokia = new Mobile1('3310');
+    samsung.price();
+    nokia.price();
+  </script>
+</body>
+</html>

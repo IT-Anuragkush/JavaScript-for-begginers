@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>prototype</title>
+</head>
+<body>
+  <script>
+    function Mobile(model_no){
+      this.model = model_no;                //instant Member
+      this.price = 4000; 
+      
+  }
+  var samsung = new Mobile('Galaxy');
+  var nokia = new Mobile(3310);
+  //samsung.color = "white";                //prototype Member
+  //nokia.color = "white";
+  //or
+  //Mobile.prototype.key = 'value';         // syntax
+  Mobile.prototype.color = 'white';
+  document.write(samsung.color);
+  document.write(nokia.color);
+  console.log(samsung);
+  console.log(nokia);
+  </script>
+</body>
+</html>

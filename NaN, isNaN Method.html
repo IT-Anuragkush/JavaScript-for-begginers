@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>isNaN method</title>
+</head>
+<body>
+  <script>
+    //isNaN() Method
+    var a = "50";                              // string 
+    var b = 10;                                // number
+    var c = 20;                                // number
+    var d = "hello";                           //String
+
+    document.write(isNaN(d) + "<br>");           //true
+    document.write(isNaN(a) + "<br>");           //false
+    document.write(isNaN(b) + "<br>");           //false
+
+    document.write(isNaN("A") + "<br>");         //false
+        
+    if(isNaN(d)){
+       document.write("Not Equal" + "<br>");              //Not Equal
+     }
+     else{
+       document.write("legal number" + "<br>");         
+     }
+
+     //or
+     if(isNaN(a)){
+       document.write("Not Equal" + "<br>");
+      }
+      else{
+        document.write("legal number" + "<br>");         //output - legal number
+      }
+
+      //or
+     if(isNaN("1")){
+       document.write("Not Equal" + "<br>");
+      }
+      else{
+        document.write("legal number" + "<br>");         //output - legal number
+      }
+  </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hello js</title>
+  <script>
+    //Rest parameter
+    /*you can write anything in place of "args" 
+     like- name,args,num,anurag */
+    function show(a,b, ...args)  
+    {
+      document.write(a + "<br>", b + "<br>");
+      document.write(args + "<br>");
+      document.write(args[0] +"<br>");   //args[0]=30, not 10
+      document.write(args[1]);          //args[1]=40, not 20
+    }
+    show(10,20,30,40,50,60,70);  //a=10, b=20, args=30,40,50,60,70
+  </script>
+  <br><br>
+  <script>
+    
+    function show(...num)  
+    {
+      document.write(num + "<br>");
+      document.write(num[0] + "<br>");      //becouse (...num) is array
+      document.write(num[3]);
+    }
+    show(10,20,30,40,50,60,70);
+  </script>
+</head>
+<body>
+  
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>get input from user</title>
+</head>
+<body>
+  <script>
+    //defining array
+    var elm = prompt("enter no of element:");
+    var geek = [];                                  //empty array
+    //var geek = new Array();
+
+    //defining array
+    //var geek = new Array(3);
+    //var elm = geek.length;
+
+    //input
+    for(let i=0; i<=elm; i++){
+      geek[i] = prompt("enter value:");
+    }
+    //display array
+    for( i=0; i<=elm; i++){                         //you can also use for..of, forEach loop 
+      document.write(geek[i] + "<br>");
+    }
+    /*
+    //display array
+    for(var value of geek){
+      document.write(value + "<br>");
+    }
+    */
+  </script>
+</body>
+</html>

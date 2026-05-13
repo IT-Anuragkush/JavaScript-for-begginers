@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charget="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Date Methods</title>
+</head>
+<body>
+  <script>
+   //get Date Methods
+   //Day as Number 1-31
+   //Hours as Number 0-23
+   //month as Number 0-11   Ex - 0=jan
+   //week day as Number 0-6  Ex - 0=sun
+
+    var tarikh = new Date();
+
+    //you can also call here
+    //document.write(formatDate(tarikh) + "<br>");       //formatDate is a Method and function call
+    document.write(formatTime(tarikh) + "<br>");         //formatDate is a Method and function call
+    
+    function formateDate(FDate){
+      var date = FDate.getDate();
+      var month = FDate.getMonth();
+          month++;                                        //because Month start 0,
+      var year = FDate.getFullYear();
+
+      //return date + "-" + month + "-" + year;
+      return month + "/" + date + "/" + year;
+    }
+    //document.write(formatDate(tarikh) + "<br>");        //formatDate is a Method and function call
+    //you can call here
+
+    //or
+
+    function formatTime(FTime){
+      var hour = FTime.getHours();
+      var minute = FTime.getMinutes();
+      var second = FTime.getSeconds();
+
+      return hour + ":" + minute + ":" + second;
+      
+    }
+    //document.write(formatTime(tarikh) + "<br>");         //formatDate is a Method and function call
+    
+  </script>
+</body>
+</html>

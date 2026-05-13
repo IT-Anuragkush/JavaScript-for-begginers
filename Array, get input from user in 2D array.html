@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>create 2D Array</title>
+</head>
+<body>
+  <script>
+    /*
+    //defining(create) 2D Array
+
+    //using Array literal
+    var geek = [[], [], []];
+
+    //using Array constructor
+    //var geek = new Array([], [], []);
+
+    //input Array
+    for(let i=0; i<2; i++){
+      for(let j=0; j<3; j++){
+       document.write(geek[i][j] = prompt("enter element:" + " "));
+      }
+      document.write("<br>");
+    }
+
+    //displaying Array
+    for(let i=0; i<2; i++){
+      for(let j=0; j<3; j++){
+        document.write(geek[i][j] + " " );
+      }
+      document.write("<br>");
+    }
+    */
+    //or
+    //using Array literal
+    var geek = [[], [], []];
+    var rows = 2;
+    var cols = 3;
+    
+    //using Array constructor
+    //var geek = new Array([], [], []);
+    //var rows = 2;
+    //var cols = 3;
+  
+    //input Array
+    for(let i=0; i<rows; i++){
+      for(let j=0; j<cols; j++){
+       document.write(geek[i][j] = prompt("enter element:" + " "));
+      }
+      document.write("<br>");
+    }
+
+    for(let i=0; i<rows; i++){
+      for(let j=0; j<cols; j++){
+        document.write( geek[i][j] + " " );
+      }
+      document.write("<br>");
+    }
+   
+  </script>
+</body>
+</html>

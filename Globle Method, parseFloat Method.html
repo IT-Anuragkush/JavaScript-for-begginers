@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>parseFloat() Method</title>
+</head>
+<body>
+  <script>
+    //globle js Method, parseFloat() Method
+    
+    document.write(parseFloat("10") + "<br>");                 //10
+    document.write(parseFloat("12.00") + "<br>");              //12
+    document.write(parseFloat("15.45") + "<br>");              //15
+    document.write(parseFloat("10 20 30") + "<br>");           //10
+    document.write(parseFloat(" 90 ") + "<br>");               //90
+    document.write(parseFloat("year 10") + "<br>");            //NaN
+    document.write(parseFloat("10 year") + "<br>");            //10
+    document.write(parseFloat("020") + "<br>");                //20
+    document.write(parseFloat("12", 8) + "<br>");              //12 octal = 10 decimal
+    document.write(parseFloat("0x12") + "<br>");               //12 hex = 18 decimal
+    document.write(parseFloat("10", 16));                      //12 hex = 16 decimal
+
+  </script>
+</body>
+</html>

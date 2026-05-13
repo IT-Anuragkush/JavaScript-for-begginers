@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>using Array constructor</title>
+</head>
+<body>
+  <script>
+    var geek = new Array();                //empty constructor
+    geek[0] = "rahul";
+    geek[1] = 'raj';
+    geek[2] = 40;
+    geek[3] = 'raju';
+    document.write(geek + "<br>");
+    document.write(geek[0] + "<br>");
+    document.write(geek[1] + "<br><br>");
+    
+    //or
+    var stu = new Array("ram", "raj", "raju", 50);
+    document.write(stu + "<br>");
+    document.write(stu[0] + "<br>");
+    document.write(stu[1] + "<br><br>");
+    
+    //var array_name = new Array(single_numeric_value);      //cann't use single numeric value
+    var stu = new Array(15); 
+    document.write(stu + "<br>");                          //output - ,,,,,,,,,,,,,,,,
+    document.write(stu[0]);                                //output - undefined
+    /*
+    this will create an empty array with 15 length. So this is not good idea to use 
+    Array constructor if you have only single numeric value. 
+    */            
+  </script>
+</body>
+</html>

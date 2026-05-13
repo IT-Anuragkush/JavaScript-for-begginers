@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>instance and prototype</title>
+</head>
+<body>
+  <script>
+    function Mobile(){
+      //Instance Member
+      this.model = 'Galaxy';
+      this.price = 4000;
+    }
+    var samsung = new Mobile();
+    var nokia = new Mobile();
+    //Prototype Member
+    //Mobile.prototype.key = 'value';
+    Mobile.prototype.color = 'white';
+    //document.write(Object.keys(samsung));          //not show color key.  so,
+    for(var key in samsung){                         
+      document.write(key);                          //now show color key
+    }
+  </script>
+</body>
+</html>

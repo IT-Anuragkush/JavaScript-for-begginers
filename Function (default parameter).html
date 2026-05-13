@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hrllo js</title>
+  <script>
+    function add(a, b, c=70)
+    {
+      document.write("first script <br>");
+      document.write(" A: " + a + "<br>");
+      document.write(" B: " + b +"<br>");
+      document.write(" C: " + c +"<br><br>");
+    }
+    add(10, 20, 30 );      //c not equal to 70 (in output)
+    add(10, 20);
+    add(10);
+  </script>
+  <script>
+    function add(a, b=70, c)
+    {
+      document.write("second script <br>");
+      document.write(" A: " + a + "<br>");
+      document.write(" B: " + b + "<br>");
+      document.write(" C: " + c + "<br><br>");
+    }
+    add(10, 20);    // b=20, c not equal to 20 so c is undefind
+  </script>
+  <script>
+    function add(a, b, c=null)  // null value ki tarah treate kiya jata hai. 
+    {
+      document.write("third script <br>");
+      document.write(" A: " + a + "<br>");
+      document.write(" B: " + b + "<br>");
+      document.write(" C: " + c + "<br> <br>");
+    }
+    add(10);    
+  </script>
+
+  <script>
+    function add( a=[a,b,c,d])
+    {
+      document.write("A1: " + a[0] + "<br>");
+      document.write("A2: " + a[1] + "<br>");
+      document.write("A3: " + a[2] + "<br>");
+      document.write("A4: " + a[3] + "<br>");
+      
+    }
+    add([101, 102, 103, 104]);   
+  </script>
+</head>
+<body>
+  
+</body>
+</html>

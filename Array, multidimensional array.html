@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>multidimensional array</title>
+</head>
+<body>
+  <script>
+    /*
+    var geek = [[], [], []];
+    geek[0][0] = "rahul";
+    geek[0][1] = "dell";
+    geek[0][2] = 40000;
+    geek[1][0] = "ram";
+    geek[1][1] = "hp";
+    geek[1][2] = 50000;
+    geek[2][0] = "raj";
+    geek[2][1] = "lenovo";
+    geek[2][2] = 45000;
+   */
+  //using Array literal
+    var geek = [
+                ["rahul", "dell", 40000],
+                ["ram", "hp", 50000],
+                ["raj", "lenovo", 45000]
+              ];
+  //using Array constructor
+   //var geek =new Array(["rahul","dell",4000],["ram","hp",50000],["raj","lenovo",45000]);
+
+ for(let i=0; i<3; i++){
+   //document.write("<br>");
+   for(let j=0; j<3; j++){
+     document.write(geek[i][j] + " ");
+     //document.write( i + " " + j + " ");        //with index no
+   }
+   document.write("<br>");
+ }
+  </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>js</title>
+  <script>
+    function disp(name1, nume2, no)
+    {
+    var a=arguments.length;
+    document.write( a +"<br><br>");
+      for(i=0; i<a; i++)
+        {
+          document.write(i +"<br>"); 
+        }
+    }
+    disp("anurag","shubham",30);
+
+ </script>
+ <br><br>
+ <script>
+  function disp(name1, nume2, no)
+    {
+    for(i=0; i<arguments.length; i++)
+      {
+        document.write(arguments[i]+ "<br>");
+      }
+    }
+  disp("anurag","shubham",30);
+</script>
+</head>
+<body>
+  
+</body>
+</html>

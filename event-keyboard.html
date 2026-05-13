@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!--2. Keyboard Events happen when the user presses a key on the keyboard:
+
+              keydown (key is pressed down)
+              keyup (key is released)
+              keypress (deprecated) -->
+
+  <input id="search" type="text" placeholder="Press a key">
+
+  <p id="demo"></p>
+
+
+  <script>
+    const search = document.getElementById("search");
+
+    function displayKey(event) {
+    // Then display the event.key
+      let demo = document.getElementById("demo");
+      // demo.innerHTML = "You pressed: " + event.key;
+      demo.innerHTML = `You pressed: ${event.key}`;
+    }
+
+    // Let k listen for keydown
+    search.addEventListener("keydown", displayKey);
+
+
+
+    // const search = document.getElementById("search");
+
+    // // Let in01 listen for keydown
+    // search.addEventListener("keydown", function (event) {
+    // // If event.code was "enter", then display text
+    //   if (event.code === "Enter") {
+    //     document.getElementById("demo").innerHTML = "Enter was pressed!";
+    //   }
+    // });
+  </script>
+</body>
+</html>

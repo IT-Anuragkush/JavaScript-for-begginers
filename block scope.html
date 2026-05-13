@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>js</title>
+  <script>
+     //block scope
+  if(true)         // it's not function, it's block scope
+  {
+    var i=10;
+    document.write(i + "<br>");
+  }
+
+  document.write(i + "<br><br>");   
+  // you can also access here because it's block, not function
+
+
+    //block scope
+    if(true)         // it's not function, it's block scope
+  {
+    let i=10;          //using "let" for variable define 
+    document.write(i + "<br>");
+  }
+
+  document.write(i + "<br>");   //now you can not acccess here
+  </script>
+</head>
+<body>
+  
+</body>
+</html>

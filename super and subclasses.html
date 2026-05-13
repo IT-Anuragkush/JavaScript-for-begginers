@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>prototype inheritance</title>
+</head>
+<body>
+  <script>
+    //Super class
+    var Mobile = function(){
+      
+    }
+    //prototype Method
+    Mobile.prototype.getmodel = function(){
+                        return(this.model);
+                   }
+
+
+    //Sub Class
+    var Samsung = function(model, price){
+      this.model = model;
+      this.price = price;
+      
+    }
+    //Sub Class
+    var Lenovo = function(model){
+      this.model = model;
+    }
+
+    //prototype inheritance               //only inharite prototype object not inharite function,class,constructor 
+    child.prototype = Object.create(parent.prototype);
+    child.prototype.constructor = child;
+
+    Samsung.prototype = Object.create(Mobile.prototype);
+    Samsung.prototype.constructor = Samsung;
+
+    Lenovo.prototype = Object.create(Mobile.prototype);
+    Lenovo.prototype.constructor = Lenovo;              
+    
+    Mobile.prototype.getprice = function(){
+                        return(this.price);
+                   }
+
+    var galaxy = new Samsung('Galaxy' , 4000);
+    var phab2 = new Lenovo('Phab2');
+
+    console.log(galaxy.getmodel());
+    console.log(galaxy.getprice());
+    console.log(phab2.getmodel());
+
+    //function for inheritance    //watching video
+  </script>
+</body>
+</html>

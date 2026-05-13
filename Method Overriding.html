@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Method overriding</title>
+</head>
+<body>
+  <script>
+    //super class
+    var Mobile = function(){
+        this.Model = 'Galaxy';
+    }
+    //prototype Member
+    Mobile.prototype.color = function(){
+                             return(this.Model + " <br> " + "color:black" + "Method sub class" + "<br>")
+                            }              
+    
+    //sub class
+    var  Laptop = function(){ 
+      this.Model = 'IdeaPad';
+    }
+   // inheritance prototype
+   Laptop.prototype = Object.create(Mobile.prototype);
+
+   //prototype Member
+   Mobile.prototype.color = function(){
+                              return(this.Model + "<br>  " +  "color:black" + "Method sub class" + "<br>" )
+                              }
+    var Lenovo = new Laptop();
+    var samsung = new Mobile();
+    
+    //Method overriding
+    //acces super class property model
+    //using sub class Object
+    document.write(Lenovo.color());
+    document.write(samsung.color());
+  </script>
+</body>
+</html>
